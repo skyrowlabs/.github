@@ -161,3 +161,27 @@ A **project shell generator** — one command in a blank repo, and it governs it
 <!-- /copy -->
 
 </div>
+
+---
+
+<p align="center">
+  <a href="https://github.com/skyrowlabs/proto-pilot"><img src="https://raw.githubusercontent.com/skyrowlabs/.github/main/profile/assets/proto-pilot/docs/assets/hero.svg" alt="proto.pilot, by SKYROW.LABS: a paper plane leaves a spark of an idea and dives into an open box. Give it an idea and a little direction, and get back a plan: the topics that matter, how they connect, and where to start." width="100%"></a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/repo-private-7a8fa8?labelColor=1c2633" alt="repo: private">
+  <img src="https://img.shields.io/badge/stage-poc-818cf8?labelColor=1c2633" alt="stage: poc">
+  <img alt="Python 3.11 to 3.14" src="https://img.shields.io/badge/python-3.11%E2%80%933.14-818cf8?labelColor=1c2633">
+  <img alt="works offline" src="https://img.shields.io/badge/works-offline-818cf8?labelColor=1c2633">
+  <img alt="skeletor version" src="https://raw.githubusercontent.com/skyrowlabs/.github/main/profile/assets/proto-pilot/docs/assets/skeletor-version.svg">
+</p>
+
+<div align="center">
+
+**<!-- copy:pp.tagline -->Describe it · Research it · Plan it<!-- /copy -->**
+
+<!-- copy:pp.short -->
+A **planning tool for ideas** — give it an idea and a little direction, and get back a researched plan: the topics that matter, how they connect, and where to start.
+<!-- /copy -->
+
+</div>
